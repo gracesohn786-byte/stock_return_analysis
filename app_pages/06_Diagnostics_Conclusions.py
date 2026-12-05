@@ -44,4 +44,3 @@ st.markdown("""
 - **The SPX sensitivity differs between the firms.** The direct Deere-minus-AGCO difference model identifies a statistically significant negative SPX coefficient.
 - **Diagnostics motivate robust inference.** Heteroskedasticity and nonnormal residuals are present; AGCO also shows evidence of serial correlation in the reported Breusch–Godfrey test.
 """)
-st.warning("Corrections to the written report: the joint interaction-test p-values (0.1088 for DE and 0.2642 for AGCO) are not below 0.05, so the correct decision is to fail to reject the null. The Corn coefficient is significant in both additive models in the supplied R results. The app recomputes tests from the workbook rather than hard-coding report conclusions.")
