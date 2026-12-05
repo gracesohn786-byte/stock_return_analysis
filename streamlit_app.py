@@ -11,7 +11,7 @@ pages = [
     st.Page("app_pages/01_Overview.py", title="Overview", default=True),
     st.Page("app_pages/02_Introduction.py", title="Introduction"),
     st.Page("app_pages/03_Data_Methods.py", title="Data & Methods"),
-    st.Page("app_pages/04_Exploratory_Analysis.py", title="Exploratory Analysis"),
+    st.Page("app_pages/04_Exploratory.py", title="Exploratory Analysis"),
     st.Page("app_pages/05_Regression_Results.py", title="Regression Results"),
     st.Page("app_pages/06_Diagnostics_Conclusions.py", title="Diagnostics & Conclusions"),
 ]
