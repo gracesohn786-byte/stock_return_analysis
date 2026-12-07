@@ -12,10 +12,11 @@ for col, label, value in zip(cols, ["Trading dates", "Companies", "Study start",
 st.divider()
 st.markdown("### Research questions")
 questions = [
-    "How are Corn, Soybean, Rate, and SPX associated with each company's daily stock returns?",
+    "How are Corn and Soybean prices associated with each company's daily stock returns?",
     "Are the Corn and Soybean coefficients statistically different within each company?",
     "Do Deere and AGCO have different sensitivities to the same economic predictors?",
-    "How much incremental explanatory power does each predictor contribute?",
+    "How is Interest Rate associated with each company's daily stock returns?",
+    "How is SPX associated with each company's daily stock returns?",
     "Did the predictor-return relationships change after 2020?",
 ]
 for i, q in enumerate(questions, 1): st.markdown(f"**{i}.** {q}")
