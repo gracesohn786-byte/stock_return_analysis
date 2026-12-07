@@ -37,10 +37,10 @@ st.caption("At a 5% significance level, p-values below 0.05 indicate evidence ag
 
 st.markdown("### Main conclusions")
 st.markdown("""
-- **Broad market performance is the dominant explanatory variable.** SPX has the largest incremental contribution to R-squared for both companies.
-- **Commodity returns contribute less than SPX.** Corn and Soybean are positively associated with returns in the additive model; their coefficients are not statistically distinguishable from each other within either company based on the HAC tests.
+- **Broad market performance (SPX) is the dominant explanatory variable.** SPX has the largest incremental contribution to R-squared for both companies.
+- **The agricultural commodity returns contribute less than SPX.** Corn and Soybean are positively associated with returns in the additive model; their coefficients are not statistically distinguishable from each other within either company based on the HAC tests.
 - **Interest-rate changes are positively associated in the fitted additive models.** This is an empirical association and differs from the negative direction hypothesized in the report.
 - **No overall post-2020 slope shift is established.** The four interaction terms are not jointly significant for either company using Newey–West covariance estimates.
-- **The SPX sensitivity differs between the firms.** The direct Deere-minus-AGCO difference model identifies a statistically significant negative SPX coefficient.
-- **Diagnostics motivate robust inference.** Heteroskedasticity and nonnormal residuals are present; AGCO also shows evidence of serial correlation in the reported Breusch–Godfrey test.
+- **The influence of SPX on stock returnsdiffers between the firms.** The direct Deere-minus-AGCO difference model identifies a statistically significant negative SPX coefficient.
+- **Diagnostics show evidence of non-constant variance and non-normality.** Heteroskedasticity and nonnormal residuals are present; AGCO also shows evidence of serial correlation in the reported Breusch–Godfrey test.
 """)
